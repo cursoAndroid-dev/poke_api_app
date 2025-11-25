@@ -182,7 +182,7 @@ class _HomeScreenState extends State<HomeScreen> {
                                                         color: color(index),
                                                         offset: Offset(0, 0),
                                                         spreadRadius: 1,
-                                                        blurRadius: 14,
+                                                        blurRadius: 15,
                                                       ),
                                                     ],
                                                   ),
